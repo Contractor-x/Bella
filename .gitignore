@@ -3,7 +3,6 @@
 
 # IDEs and editors
 .idea/
-.vscode/
 
 # OS-generated files
 .DS_Store
@@ -11,3 +10,4 @@
 ._*
 .Spotlight-V100
 .Trashes
+config.bat
